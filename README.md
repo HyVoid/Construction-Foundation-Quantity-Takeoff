@@ -24,7 +24,7 @@ Positioned right after drawing measurement (PlanSwift, Bluebeam Revu, AutoCAD, o
 
 
 >
-> * [🌐 **Try the Instant Browser Calculator** *(Explore the core calculation logic live — No login or download required)*](https://hyvoid.github.io/Foundation-Quantity-Takeoff-BBS-BOQ-Cost-Estimation-Excel-Toolkit/)
+> * [🌐 **Try the Instant Browser Calculator** *(Explore the core calculation logic live — No login or download required)*](https://hyvoid.github.io/Construction-Foundation-Quantity-Takeoff/)
 > * [📥 **Get the Offline Excel Workbook (.xlsx) — Pick Free (`$0`) or Optional Pro on One Page**](https://theseusworkshop.com/l/ncaol?utm_source=github&utm_medium=GitHub%20README)
 
 ---
