@@ -403,7 +403,7 @@ This product is maintained and improved through practical use and user feedback 
 
 - **Questions & workflow fit:** [Ask about footing, pile, beam, or column inputs, BOQ outputs, edition differences, or request a free download link](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
 - **Ideas & improvements:** [Suggest new structural elements, measurement rules, validation checks, or commercial reports](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
-- **Report a bug or issue:** [Open the foundation QTO issue form](https://github.com/HyVoid/Foundation-Quantity-Takeoff-BBS-BOQ-Cost-Estimation-Excel-Toolkit/issues/new?template=bug-report.yml)
+- **Report a bug or issue:** [Open the foundation QTO issue form](https://github.com/HyVoid/Construction-Foundation-Quantity-Takeoff/issues/new?template=bug-report.yml)
 - **Product updates & changelog:** [Follow product updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
 
 *When reporting a bug, please include your edition (Free Core or Pro), element type, worksheet name, synthetic input dimensions, affected bar size or quantity, and expected versus actual result. Privacy reminder: Share anonymized or sample data only—do not upload confidential client drawings, live tender documents, proprietary structural design files, or real supplier quotes.*
