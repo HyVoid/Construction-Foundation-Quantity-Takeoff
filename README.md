@@ -424,10 +424,10 @@ Theseus Workshop turns established business and operational logic into practical
 Explore adjacent Excel workbooks covering other stages of construction estimating, budgeting, and project cost control:
 
 - **[construction-estimating](https://github.com/HyVoid/construction-estimating)** — Standardize full-scope tender estimating and turn completed estimates into reusable unit-cost libraries.
-- **[residential-boq-template](https://github.com/HyVoid/residential-boq-template)** — Build residential BOQ estimates and track approved budgets against actual spending by division.
+- **[Residential-Construction-Estimating](https://github.com/HyVoid/Residential-Construction-Estimating)** — Build residential BOQ estimates and track approved budgets against actual spending by division.
 - **[AIA-Construction-Estimating](https://github.com/HyVoid/AIA-Construction-Estimating)** — Compare baseline estimates against tracked actual costs and progress billing using AIA-standard formats.
 - **[construction-project-management](https://github.com/HyVoid/construction-project-management)** — Integrate budgets, approved change orders, actual costs, progress billing, and cash flow in one project control workbook.
-- **[tunnel-cost-estimator-boq-excel](https://github.com/HyVoid/tunnel-cost-estimator-boq-excel)** — Estimate drill-and-blast tunnel excavation, support, equipment, and labor into a structured civil BOQ.
+- **[tunnel-cost-estimating](https://github.com/HyVoid/tunnel-cost-estimating)** — Estimate drill-and-blast tunnel excavation, support, equipment, and labor into a structured civil BOQ.
 
 ---
 
