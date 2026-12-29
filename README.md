@@ -11,9 +11,9 @@
 
 Positioned immediately after drawing measurement (PlanSwift, Bluebeam Revu, AutoCAD, Cubicost, or PDF takeoffs), this workbook serves as a **unified calculation, audit, and commercial pricing hub**. Enter raw footing, pile, pile cap, ground beam, column, and trench excavation dimensions once to calculate traceable **concrete volumes ($\text{m}^3$), bulked earthwork volumes, contact formwork areas ($\text{m}^2$), diameter-grouped rebar tonnage ($\text{kg}$ / tonnes), and a priced BOQ**—powered by dynamic Excel formulas, zero VBA macros, and zero recurring software subscriptions.
 
-> **Try the workflow:** [Open the Interactive Workflow Demo](https://hyvoid.github.io/Construction-Foundation-Quantity-Takeoff/) — Explore a representative substructure takeoff and pricing flow in your browser. This browser trial demonstrates the problem-solving process; it does not include the full multi-sheet BBS engine, local project saving, pre-bid audit checks, or Pro commercial modules of the Excel workbook.
+> **Try the workflow:** [Open the Interactive Workflow Demo](https://hyvoid.github.io/Construction-Foundation-Quantity-Takeoff/). Explore a representative substructure takeoff and pricing flow in your browser. This browser trial demonstrates the problem-solving process; it does not include the full multi-sheet BBS engine, local project saving, pre-bid audit checks, or Pro commercial modules of the Excel workbook.
 >
-> **Use the Excel workbench:** [Compare & Get the Offline Excel Workbook (`.xlsx`) — Free Core (`$0`) or Optional Pro Edition](https://theseusworkshop.com/l/ncaol?utm_source=github&utm_medium=GitHub%20README) — Choose the workbook edition that matches your estimating and commercial delivery workflow on the same product page.
+> **Use the Excel workbench:** [Compare & Get the Offline Excel Workbook (`.xlsx`) — Free Core (`$0`) or Optional Pro Edition](https://theseusworkshop.com/l/ncaol?utm_source=github&utm_medium=GitHub%20README). Choose the workbook edition that matches your estimating and commercial delivery workflow on the same product page.
 
 ---
 
@@ -49,7 +49,7 @@ The **Browser Demo** is a lightweight, limited trial experience intended to help
 
 - **Preview Channel (Browser Trial):** Try the representative workflow online via the [Interactive Workflow Demo](https://hyvoid.github.io/Construction-Foundation-Quantity-Takeoff/).
 - **Official Excel Workbook Download (Recommended):** Select either the **Free Core Edition (`$0`)** or the optional **Pro Edition** on one shared product page: [Access on Theseus Workshop](https://theseusworkshop.com/l/ncaol?utm_source=github&utm_medium=GitHub%20README).
-- **Alternative Free Delivery Route (GitHub Request):** If store checkout is inconvenient, leave your email address and this repository name in [GitHub Discussions](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions) to request a free download link *(delivery route only, not a separate edition)*.
+- **Alternative Free Delivery Route (GitHub Request):** Prefer a Google Sheets copy? Leave your email address and this repository name in [GitHub Discussions](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions) to request a free download link *(delivery route only, not a separate edition)*.
 - **Excel Compatibility Note:** Both `.xlsx` editions rely on modern dynamic-array functions (`LET` and auto-spilling ranges) and require **Microsoft Excel 365 or Excel 2021+**. Opening or editing the workbook directly in Google Sheets may trigger `#NAME?` or spill errors due to formula-engine differences; always download and open natively as `.xlsx` in desktop Excel.
 
 ---
@@ -412,12 +412,13 @@ This product is maintained and improved through practical use and user feedback 
 
 ## About Theseus Workshop
 
-**Practical industry frameworks, simplified into everyday Excel tools.**
+**Practical Tools for Clearer Business Decisions.**
 
-Theseus Workshop turns established business and operational logic into practical, lightweight decision tools. Our focus is to make useful analysis accessible through familiar spreadsheets, with clear workflows and without unnecessary software complexity.
+Theseus Workshop turns recurring operational and industry logic into editable, unlocked Excel workbooks and operational guides. We build focused spreadsheet systems for teams and independent operators who need traceable calculations in familiar tools.
 
-- **Get this tool (Free Core `$0` or Optional Pro):** [Theseus Workshop Product Page](https://theseusworkshop.com/l/ncaol?utm_source=github&utm_medium=GitHub%20README)
-- **Browse all toolkits:** [Theseus Workshop](https://theseusworkshop.com)
+- **Get this workbook (Free Core & Pro Edition):** [View Construction Foundation QTO & Rebar BBS Calculator in the Workshop](https://theseusworkshop.com/l/ncaol?utm_source=github&utm_medium=GitHub%20README)
+- **Explore all nine domains on GitHub:** [Business Decision Toolbox](https://github.com/HyVoid/business-decision-toolbox)
+- **Publisher standards and background:** [About Theseus Workshop](https://github.com/HyVoid/HyVoid)
 
 ### Companion Tools
 
@@ -439,14 +440,19 @@ Distributed Excel workbook editions (`.xlsx`, including the Free Core Edition an
 
 ---
 
-## Stay Connected with Theseus Workshop
+## Keep Thinking with Theseus Workshop
 
-This workbook is part of a wider collection of practical tools for recurring business decisions. **Theseus Workshop** turns established business and industry logic into straightforward Excel tools that everyday operators can use—without unnecessary software complexity.
+Every repository in Theseus Workshop documents the logic behind a recurring operational decision. Pick up where it helps most:
 
-If you would like to hear about new tools, practical workflow ideas, and updates from our work, you are welcome to follow along *(completely optional)*:
+1. **Put this method to work:** [View Construction Foundation QTO & Rebar BBS Calculator in the Workshop](https://theseusworkshop.com/l/ncaol?utm_source=github&utm_medium=GitHub%20README) to compare Free Core and Pro editions, inspect workbook previews, and download the editable Excel workbook.
+2. **Read the logic behind the numbers:** [Explore Construction & Project Controls in the Journal](https://blog.theseusworkshop.com/solutions/construction-project-controls) for operational guides on scheduling rules, progress measurement, and construction cash curves.
+3. **Look through other operational domains:** [Browse the Workshop](https://theseusworkshop.com/) to inspect editable workbooks and free starter sheets across nine domains. Buying is optional.
+4. **Follow for the long term:** [Subscribe by email](https://theseusworkshop.com/subscribe) or follow the [RSS feed](https://blog.theseusworkshop.com/feed.xml) for quiet notes on new operational guides, free starter sheets, and domain workbooks.
 
-1. **Browse all toolkits:** [Theseus Workshop](https://theseusworkshop.com)
-2. **Read the Journal:** [learn the magic here](https://blog.theseusworkshop.com/)
-3. **subscribe to our latest updates:** [let's see what's cool next](https://theseusworkshop.com/subscribe)
+---
 
-Thank you again for being part of **Theseus Workshop**. We hope this workbook makes your project planning clearer, smoother, and more rewarding.
+**Theseus Workshop**  
+*Stay Curious. Choose Thoughtfully. Deliver Reliably.*
+
+Build the judgment everyday work rarely teaches.  
+**Keep thinking with Theseus Workshop.**
